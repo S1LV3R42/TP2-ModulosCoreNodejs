@@ -1,0 +1,29 @@
+AVISO #001 — PRIORIDAD ALTA
+  ─────────────────────────────────────────────────────────────────────
+  Se requiere re-evaluación del presupuesto del Departamento de
+  Purificadores de Agua (Sector B2). La asignación actual excede
+  en un 18% el límite trimestral aprobado. Presentar informe
+  correctivo antes del 15-MAR-2277.
+  — Supervisora S. / Administración Central
+
+  AVISO #002 — RECORDATORIO
+  ─────────────────────────────────────────────────────────────────────
+  La reunión semanal de seguridad se mantiene en el Sector C3,
+  sala de juntas principal, todos los martes a las 09:00 EST.
+  Asistencia OBLIGATORIA para personal de rangos 3 y superior.
+  — Dpto. de Recursos Humanos
+
+  AVISO #003 — MANTENIMIENTO PROGRAMADO
+  ─────────────────────────────────────────────────────────────────────
+  Se realizará mantenimiento preventivo en los generadores
+  principales del Nivel -4 el próximo viernes de 02:00 a 05:00 EST.
+  Durante ese período, los terminales del Sector D estarán OFFLINE.
+  — Dpto. de Ingeniería y Mantenimiento
+
+  AVISO #004 — INFORMATIVO
+  ─────────────────────────────────────────────────────────────────────
+  Nuevo protocolo de acceso biométrico activado en todos los
+  puntos de entrada del Vault. Todos los empleados deben
+  re-registrar sus credenciales en el Módulo de Seguridad
+  antes del 01-ABR-2277.
+  — Dpto. de Seguridad Vault-Tec
